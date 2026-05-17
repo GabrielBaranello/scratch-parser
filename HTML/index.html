@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scratch parser</title>
+    <link rel="stylesheet" href="./../css/index.css">
+</head>
+<body>
+    <h1>Scratch Parser</h1>
+    <input type="file" name="prollecto en .zip" id="file">
+    <div id="flux-container">
+    <div class="codeblock">
+        <pre id="salidaVariables">Variables, eventos, etc.:
+</pre>
+        <button class="copy-btn" aria-label="Copy code">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"> <rect x="9" y="9" width="13" height="13" rx="2"/> <path d="M5 15H4a2 2 0 0 1-2-2V4 a2 2 0 0 1 2-2h9 a2 2 0 0 1 2 2v1"/></svg>
+    </button>
+    </div>
+    <div class="codeblock">
+        <pre id="salidaBloques">Solo bloques:
+</pre>
+        <button class="copy-btn" aria-label="Copy code">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"> <rect x="9" y="9" width="13" height="13" rx="2"/> <path d="M5 15H4a2 2 0 0 1-2-2V4 a2 2 0 0 1 2-2h9 a2 2 0 0 1 2 2v1"/></svg>
+    </button>
+    </div>
+    <div class="codeblock">
+        <pre id="salidaGeneral">Todo:
+</pre>
+        <button class="copy-btn" aria-label="Copy code">
+        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"> <rect x="9" y="9" width="13" height="13" rx="2"/> <path d="M5 15H4a2 2 0 0 1-2-2V4 a2 2 0 0 1 2-2h9 a2 2 0 0 1 2 2v1"/></svg>
+    </button>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+    <script src="./../js/ai_copy-icon.js"></script>
+    <script src="./../js/parser.js" type="module"></script>
+</body>
+</html>

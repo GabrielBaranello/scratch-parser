@@ -1,0 +1,23 @@
+.codeblock {
+    margin: 20px 0; 
+    position: relative; 
+    border: 1px solid #ccc; 
+    padding: 10px; 
+    width: 98%;
+}
+
+#flux-container{
+    
+}
+
+pre {
+    white-space: pre-wrap;       /* Mantiene espacios y saltos, pero baja de línea */
+    word-wrap: break-word;       /* Rompe palabras muy largas si es necesario */
+    word-break: break-word;      /* Compatibilidad estándar adicional */
+}
+
+.copy-btn { 
+    cursor: pointer; 
+    display: block; 
+    margin-bottom: 5px; 
+}
